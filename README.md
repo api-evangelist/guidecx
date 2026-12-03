@@ -1,4 +1,4 @@
-# GUIDEcx
+# GUIDEcx, Inc.
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,155 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-GUIDEcx is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://www.nasdaqprivatemarket.com/
+GUIDEcx, Inc. provides a customer onboarding platform that helps businesses streamline the onboarding process with automated workflows, AI‑driven insights, and integrations to major CRMs like Salesforce, HubSpot, and Microsoft Dynamics. The solution offers project‑management features, real‑time visibility, and compliance certifications such as SOC 2, enabling teams to reduce time‑to‑value, improve client engagement, and maintain secure data handling.
+
+**Areas:** Customer-Onboarding · SaaS · CRM-Integration · AI · Project-Management
+
+## GUIDEcx, Inc. on APIs.io
+
+Everything profiled for GUIDEcx, Inc. is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/guidecx/](https://apis.io/providers/guidecx/)** — or go straight to one of the APIs or properties below.
+
+### APIs (13)
+
+- [GUIDEcx, Inc. Custom Fields API](https://apis.io/apis/guidecx/guidecx-custom-fields-api/) — The Custom Fields API from GUIDEcx, Inc., for custom fields.
+- [GUIDEcx, Inc. Custom Merge Tags API](https://apis.io/apis/guidecx/guidecx-custom-merge-tags-api/) — The Custom Merge Tags API from GUIDEcx, Inc., for custom merge tags.
+- [GUIDEcx, Inc. Milestones API](https://apis.io/apis/guidecx/guidecx-milestones-api/) — The Milestones API from GUIDEcx, Inc., for milestones.
+- [GUIDEcx, Inc. Notes API](https://apis.io/apis/guidecx/guidecx-notes-api/) — The Notes API from GUIDEcx, Inc., for notes.
+- [GUIDEcx, Inc. Project Tags API](https://apis.io/apis/guidecx/guidecx-project-tags-api/) — The Project Tags API from GUIDEcx, Inc., for project tags.
+- [GUIDEcx, Inc. Projects API](https://apis.io/apis/guidecx/guidecx-projects-api/) — A GUIDEcx Project is the main record for collaboration for your team. Projects can be managed with customers, individuals, or with internal teams.
+- [GUIDEcx, Inc. Task Groups API](https://apis.io/apis/guidecx/guidecx-task-groups-api/) — The Task Groups API from GUIDEcx, Inc., for task groups.
+- [GUIDEcx, Inc. Task Tags API](https://apis.io/apis/guidecx/guidecx-task-tags-api/) — The Task Tags API from GUIDEcx, Inc., for task tags.
+- [GUIDEcx, Inc. Tasks API](https://apis.io/apis/guidecx/guidecx-tasks-api/) — Tasks are how you collaborate one work to be done with your customer. Tasks can be assigned to an internal team member, a customer, or a third party.
+- [GUIDEcx, Inc. Templates API](https://apis.io/apis/guidecx/guidecx-templates-api/) — The Template API provides developers the ability to manage the library of project plan templates for your team to use when managing projects. These…
+- [GUIDEcx, Inc. Time Management API](https://apis.io/apis/guidecx/guidecx-time-management-api/) — Time tracking is how organizations record the working hours of employees and ensure those employees are compensated accurately for their time. GUIDEcx Time…
+- [GUIDEcx, Inc. Users API](https://apis.io/apis/guidecx/guidecx-users-api/) — The Users API from GUIDEcx, Inc., for users.
+- [GUIDEcx, Inc. Webhooks API](https://apis.io/apis/guidecx/guidecx-webhooks-api/) — *Note*: this is an experimental feature. Not all events documented here are fully supported yet and event payloads may change without notice. A webhook is a…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Guidecx Webhooks](https://apis.io/asyncapis/guidecx/guidecx-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [GUIDEcx, Inc. Agentic Access](https://apis.io/agentic-access/guidecx/guidecx-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CreateProjectRequest](https://apis.io/schemas/guidecx/guidecx-create-project-request/)
+- [CreateTaskInput](https://apis.io/schemas/guidecx/guidecx-create-task-input/)
+- [CreateTimeRecordRequest](https://apis.io/schemas/guidecx/guidecx-create-time-record-request/)
+- [ProjectDetailsResponse](https://apis.io/schemas/guidecx/guidecx-project-details-response/)
+- [UpdateProjectData](https://apis.io/schemas/guidecx/guidecx-update-project-data/)
+- [UpdateTaskData](https://apis.io/schemas/guidecx/guidecx-update-task-data/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Guidecx Context](https://apis.io/jsonld/guidecx/guidecx-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [GUIDEcx, Inc. API Rules](https://apis.io/rules/guidecx/guidecx-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [GUIDEcx, Inc. Authentication](https://apis.io/security/guidecx/guidecx-authentication/)
+- [GUIDEcx, Inc. Domain Security](https://apis.io/security/guidecx/guidecx-domain-security/)
+- [GUIDEcx, Inc. Trust Center](https://apis.io/security/guidecx/guidecx-trust-center/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [GUIDEcx, Inc. Plans Pricing](https://apis.io/plans/guidecx/guidecx-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.guidecx.com/)
+- [Documentation](https://www.guidecx.com/api/)
+- [Getting started](https://help.guidecx.com/en/articles/5643518-single-sign-on-sso-setup)
+- [API reference](https://www.guidecx.com/api/)
+- [Pricing](https://www.guidecx.com/products/pricing/)
+- [Support](https://help.guidecx.com/en/)
+- [Blog](https://www.guidecx.com/blog/)
+- [Compliance](https://trust.guidecx.com/)
+- [Terms of service](https://www.guidecx.com/tos/)
+- [Privacy policy](https://www.guidecx.com/privacy/)
+- [GitHub](https://github.com/guidecx)
+
+## API Evangelist rating
+
+**Kin Score 66.5** — exemplar · rubric 0.30.0 · scored 2026-12-03
+
+| Facet | Score |
+|---|---|
+| Discoverability | 76.8 |
+| Contract quality | 76.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 35.7 |
+| Developer ergonomics | 54.0 |
+| Access clarity | 64.3 |
+
+**Agent readiness 40.8** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 27.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/guidecx/](https://apis.io/providers/guidecx/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for GUIDEcx, Inc.: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/guidecx/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
